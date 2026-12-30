@@ -42,3 +42,34 @@ body {
   background: #916CE7; 
   opacity: 1;
 }
+
+/* Constrain the modal to the viewport and scroll each slide's content */
+.swiper.modal-swiper {
+  overflow: hidden;
+}
+
+.modal-swiper .swiper-slide > * {
+  max-height: calc(90vh - 60px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #916CE7 transparent;
+}
+
+.modal-swiper .swiper-slide > *::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-swiper .swiper-slide > *::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 8px 0;
+}
+
+.modal-swiper .swiper-slide > *::-webkit-scrollbar-thumb {
+  background: #916CE7;
+  border-radius: 9999px;
+}
+
+.modal-swiper .swiper-slide > *::-webkit-scrollbar-thumb:hover {
+  background: #C3A7FF;
+}
