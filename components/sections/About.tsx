@@ -70,20 +70,21 @@ const About = () => {
 
 
           {/* {SECOND SECTION} */}
-          <section className="gap-2 px-3 py-4 rounded-xl bg-[#1A1A1A] space-y-1 mb-8 lg:mb-4">
-            {content.map((c, index) => { 
+          {/* <section className="gap-2 px-3 py-4 rounded-xl bg-[#1A1A1A] space-y-1 mb-8 lg:mb-4">
+            {content.map((c, index) => {
               const Icon = c.icon
-              return(
-              <div
-                key={index}
-                className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1B1B1B]"
-              >
-                
-                <Icon color='#916CE7' />
-                <p className="text-sm leading-none">{c.word}</p>
-              </div>
-            )})}
-          </section>
+              return (
+                <div
+                  key={index}
+                  className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1B1B1B]"
+                >
+
+                  <Icon color='#916CE7' />
+                  <p className="text-sm leading-none">{c.word}</p>
+                </div>
+              )
+            })}
+          </section> */}
 
 
           {/* {THIRD SECTION} */}
@@ -95,6 +96,14 @@ const About = () => {
 
             {/* {RESUME POSITION IN MOBILE VIEW} */}
             <Link href={'/resume.pdf'} className="flex-1 md:hidden"><button className='text-center w-full py-5 rounded-xl bg-[#1F1F1F]'>Resume</button></Link>
+          </section>
+
+
+          <section className="gap-2 px-3 py-4 rounded-xl bg-[#1A1A1A] space-y-1 mb-8 lg:mb-4 max-h-[240px] overflow-y-auto scrollbar-hide mt-3">
+            Frontend Engineer with 4+ years of experience  designing and building scalable, responsive web applications
+            using React, Next.js, TypeScript, and Tailwind. Proven expertise in translating complex UI/UX designs into
+            performant, reusable components, integrating RESTful APIs, and optimizing for cross-platform usability.
+            <p></p>
           </section>
         </section>
       </BackgroundLayout>

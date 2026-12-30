@@ -16,11 +16,28 @@ const content = [
   //   title: "Nuroki",
   //   alt: "nuroki"
   // },
+
+  {
+    title: "PlumbagoHR",
+    alt: "plumbagohr"
+  },
+  {
+    title: "Readie AI Portal",
+    alt: "readie-ai"
+  },
+  {
+    title: "Quantiq",
+    alt: "quantiq"
+  },
+  {
+    title: "Deevi",
+    alt: "deevi"
+  },
   {
     title: "MyFlix",
     alt: "myflix"
   },
-  
+
   // {
   //   title: "KoloSquad",
   //   alt: "kolosquad"
@@ -64,6 +81,35 @@ const slides: SlidesType[] = [
   //   icon: "/images/icons/nuroki.ico",
   //   link: "https://nuroki.vercel.app/"
   // },
+
+  {
+    title: "PlumbagoHR",
+    content: "A modern HR management platform designed to simplify workforce management through an intuitive interface and streamlined employee management workflows.",
+    pic: "/images/plumbagohr.png",
+    icon: "/images/icons/plumbagohr.ico",
+    link: ""
+  },
+  {
+    title: "Readie AI Portal",
+    content: "A Candidate Integrity & Audit Portal built for Readie AI, providing a structured interface for reviewing candidate assessments, monitoring evaluation records, and managing assessment integrity.",
+    pic: "/images/readie-ai.png",
+    icon: "/images/icons/readie-ai-logo.png",
+    link: "https://readie-ai-audit-portal.vercel.app/"
+  },
+  {
+    title: "Quantiq",
+    content: "An AI-powered investment operating system designed for institutional investors. It brings investment research, portfolio analysis, institutional governance, and investment decision-making into a unified platform.",
+    pic: "/images/quantiq.png",
+    icon: "/images/icons/quantiq.ico",
+    link: "https://invest-os.smart-investos26.workers.dev/"
+  },
+  {
+    title: "Deevi",
+    content: "Deevi is a service marketplace connecting customers with trusted, skilled artisans and service professionals for their everyday needs. From home repairs to personal services and deliveries, Deevi makes finding, hiring, and managing reliable services easier.",
+    pic: "/images/deevi.png",
+    icon: "/images/icons/deevi.svg",
+    link: "https://deevi-afr.vercel.app/"
+  },
   {
     title: "MyFlix",
     content: "MyFlix site is a clean movie recommendation hub—discover, preview, and explore films with a sleek UI, simple navigation, and a cinematic feel without the clutter.",
@@ -134,8 +180,8 @@ const Projects = () => {
               alt=""
               className="object-contain"
             /> */}
-            
-              <FaFolder color='#916CE7' />
+
+            <FaFolder color='#916CE7' />
             <p className="text-sm leading-none">Projects</p>
           </div>
           <p className='mb-7 lg:mb-7 md:mb-11'>Works Gallery</p>
@@ -187,9 +233,11 @@ const Projects = () => {
                             {item.title}
                           </p>
                         </div>
-                        <Link href={item.link}>
-                          <div className=" text-[#916CE7] pr-5">Live</div>
-                        </Link>
+                        {item.link && (
+                          <Link href={item.link}>
+                            <div className=" text-[#916CE7] pr-5">Live</div>
+                          </Link>
+                        )}
                       </div>
 
                       <div className="w-full mt-3">

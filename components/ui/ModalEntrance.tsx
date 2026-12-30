@@ -17,7 +17,7 @@ export default function AnimatedModal({ props, children }: { props: string, chil
     <AnimatePresence>
       {open && (
         <div
-          className="fixed inset-0 flex items-center justify-center bg-black/50 z-50 select-none"
+          className="fixed inset-0 flex items-center justify-center bg-black/50 z-50 select-none "
           onClick={() => setOpen(false)}
         >
           <motion.div
@@ -41,7 +41,7 @@ export default function AnimatedModal({ props, children }: { props: string, chil
                 <p>{props}</p>
               </section>
               <div className="absolute top-6 right-3" onClick={() => setOpen(false)}>
-                <Image src={'/images/xButton.png'} width={10} height={10} alt="exit"/>
+                <Image src={'/images/xButton.png'} width={10} height={10} alt="exit" />
               </div>
             </motion.div>
 
